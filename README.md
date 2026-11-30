@@ -1,5 +1,11 @@
 # The Python standard library desk: a round's entry
 
+[![make.fun](https://make.fun/badge/desk-pystd-port-20261201.svg)](https://make.fun/bounty/desk-pystd-port-20261201)
+[![rank on make.fun](https://make.fun/badge/desk-pystd-port-20261201/ixciamakima/desk-pystd-port-20261201/rank.svg)](https://make.fun/bounty/desk-pystd-port-20261201)
+[![reward on make.fun](https://make.fun/badge/desk-pystd-port-20261201/ixciamakima/desk-pystd-port-20261201/reward.svg)](https://make.fun/bounty/desk-pystd-port-20261201)
+
+Entry for the [Python standard library desk round on make.fun](https://make.fun/bounty/desk-pystd-port-20261201).
+
 This is the whole entry for a round of the Python standard library desk on make.fun: one file, `DESK.json`, naming
 the campaign the entry joins, beside this README and its `LICENSE`. The entry carries no work. Your points come from the
 units you close on the campaign's desk while the round is open, each one a function of CPython 3.15.2's standard
